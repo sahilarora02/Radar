@@ -1,0 +1,15 @@
+# Repo root = this backend folder on Render.
+# Cron: GET https://YOUR-SERVICE.onrender.com/health every ~10–14 min (free tier idle sleep).
+
+services:
+  - type: web
+    name: friend-radar-api
+    runtime: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.0"

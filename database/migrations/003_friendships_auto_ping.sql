@@ -1,0 +1,1 @@
+ALTER TABLE friendships ADD COLUMN IF NOT EXISTS last_auto_ping_at TIMESTAMPTZ;
